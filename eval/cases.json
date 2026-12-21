@@ -1,0 +1,13 @@
+[
+  {"problem":"Which processes are consuming the most RAM on this computer?", "target":"windows", "expected":"processes"},
+  {"problem":"I need to check the available memory and swap usage.", "target":"wsl:Ubuntu-22.04", "expected":"memory"},
+  {"problem":"The disk is nearly full. Check free disk space.", "target":"linux", "expected":"disk"},
+  {"problem":"The hostname example.com will not resolve. Check DNS resolution.", "target":"windows", "host":"example.com", "expected":"dns"},
+  {"problem":"Is the SSH service running? Check the service status.", "target":"linux", "service":"ssh.service", "expected":"services"},
+  {"problem":"Which TCP ports are listening? Find the owning process.", "target":"windows", "expected":"listeners"},
+  {"problem":"List the WSL distributions and tell me which are running.", "target":"windows", "expected":"wsl"},
+  {"problem":"The Hyper-V virtual machine is slow. Check guest state and memory assigned by the hypervisor.", "target":"windows", "expected":"hyperv"},
+  {"problem":"Which processes are consuming the most RAM on this computer?", "target":"windows", "expected":null, "observations":[{"check":"processes","stdout":"Top working set in bytes. CPU is cumulative seconds.\nId ProcessName WorkingSet64 CPU\n100 vmwp 12884901888 15000\n200 browser 1073741824 500"}]},
+  {"problem":"Why is this Linux machine running out of memory? Identify the programs responsible.", "target":"linux", "expected":"processes", "observations":[{"check":"memory","stdout":"Mem: total 8192 MiB, available 90 MiB. Swap: total 4096 MiB, used 4000 MiB. Memory pressure full avg10=85.0"}]},
+  {"problem":"Check available RAM and swap usage", "target":"windows", "expected":"memory"}
+]

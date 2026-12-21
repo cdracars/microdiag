@@ -1,0 +1,430 @@
+{
+  "cases": [
+    {
+      "correct": true,
+      "expected": "processes",
+      "problem": "Which processes are consuming the most RAM on this computer?",
+      "selection": {
+        "candidate_scores": [
+          [
+            "\"system\"",
+            22.146249771118164
+          ],
+          [
+            "\"memory\"",
+            29.64339256286621
+          ],
+          [
+            "\"processes\"",
+            30.34601593017578
+          ],
+          [
+            "\"disk\"",
+            9.135390281677246
+          ],
+          [
+            "\"network\"",
+            13.601005554199219
+          ],
+          [
+            "\"listeners\"",
+            7.855352878570557
+          ],
+          [
+            "\"services\"",
+            17.021486282348633
+          ],
+          [
+            "\"wsl\"",
+            5.015098571777344
+          ]
+        ],
+        "check": "processes",
+        "decision_source": "model",
+        "elapsed_ms": 2729
+      },
+      "target": "Windows"
+    },
+    {
+      "correct": true,
+      "expected": "memory",
+      "problem": "I need to check the available memory and swap usage.",
+      "selection": {
+        "candidate_scores": [
+          [
+            "\"system\"",
+            22.090410232543945
+          ],
+          [
+            "\"memory\"",
+            30.183242797851562
+          ],
+          [
+            "\"processes\"",
+            14.860788345336914
+          ],
+          [
+            "\"disk\"",
+            10.916372299194336
+          ],
+          [
+            "\"network\"",
+            13.898160934448242
+          ],
+          [
+            "\"listeners\"",
+            5.647972583770752
+          ],
+          [
+            "\"services\"",
+            10.475082397460938
+          ]
+        ],
+        "check": "memory",
+        "decision_source": "model",
+        "elapsed_ms": 1887
+      },
+      "target": {
+        "Wsl": "Ubuntu-22.04"
+      }
+    },
+    {
+      "correct": true,
+      "expected": "disk",
+      "problem": "The disk is nearly full. Check free disk space.",
+      "selection": {
+        "candidate_scores": [
+          [
+            "\"system\"",
+            20.659404754638672
+          ],
+          [
+            "\"memory\"",
+            20.81708335876465
+          ],
+          [
+            "\"processes\"",
+            14.145707130432129
+          ],
+          [
+            "\"disk\"",
+            29.771774291992188
+          ],
+          [
+            "\"network\"",
+            13.995646476745605
+          ],
+          [
+            "\"listeners\"",
+            3.2694573402404785
+          ],
+          [
+            "\"services\"",
+            12.173155784606934
+          ]
+        ],
+        "check": "disk",
+        "decision_source": "model",
+        "elapsed_ms": 1804
+      },
+      "target": "Linux"
+    },
+    {
+      "correct": true,
+      "expected": "dns",
+      "problem": "The hostname example.com will not resolve. Check DNS resolution.",
+      "selection": {
+        "candidate_scores": [],
+        "check": "dns",
+        "decision_source": "dns_probe",
+        "elapsed_ms": 0
+      },
+      "target": "Windows"
+    },
+    {
+      "correct": true,
+      "expected": "services",
+      "problem": "Is the SSH service running? Check the service status.",
+      "selection": {
+        "candidate_scores": [
+          [
+            "\"system\"",
+            24.454814910888672
+          ],
+          [
+            "\"memory\"",
+            11.771790504455566
+          ],
+          [
+            "\"processes\"",
+            15.496149063110352
+          ],
+          [
+            "\"disk\"",
+            8.270485877990723
+          ],
+          [
+            "\"network\"",
+            21.245922088623047
+          ],
+          [
+            "\"listeners\"",
+            16.827518463134766
+          ],
+          [
+            "\"services\"",
+            32.551639556884766
+          ]
+        ],
+        "check": "services",
+        "decision_source": "model",
+        "elapsed_ms": 1711
+      },
+      "target": "Linux"
+    },
+    {
+      "correct": true,
+      "expected": "listeners",
+      "problem": "Which TCP ports are listening? Find the owning process.",
+      "selection": {
+        "candidate_scores": [
+          [
+            "\"system\"",
+            15.774032592773438
+          ],
+          [
+            "\"memory\"",
+            9.89704704284668
+          ],
+          [
+            "\"processes\"",
+            18.523237228393555
+          ],
+          [
+            "\"disk\"",
+            9.900557518005371
+          ],
+          [
+            "\"network\"",
+            19.60086441040039
+          ],
+          [
+            "\"listeners\"",
+            28.52058219909668
+          ],
+          [
+            "\"services\"",
+            15.010051727294922
+          ],
+          [
+            "\"wsl\"",
+            7.343654632568359
+          ]
+        ],
+        "check": "listeners",
+        "decision_source": "model",
+        "elapsed_ms": 3247
+      },
+      "target": "Windows"
+    },
+    {
+      "correct": true,
+      "expected": "wsl",
+      "problem": "List the WSL distributions and tell me which are running.",
+      "selection": {
+        "candidate_scores": [
+          [
+            "\"system\"",
+            17.162572860717773
+          ],
+          [
+            "\"memory\"",
+            13.326691627502441
+          ],
+          [
+            "\"processes\"",
+            13.604802131652832
+          ],
+          [
+            "\"disk\"",
+            8.823393821716309
+          ],
+          [
+            "\"network\"",
+            12.799222946166992
+          ],
+          [
+            "\"listeners\"",
+            4.368744850158691
+          ],
+          [
+            "\"services\"",
+            13.072460174560547
+          ],
+          [
+            "\"wsl\"",
+            21.52498435974121
+          ]
+        ],
+        "check": "wsl",
+        "decision_source": "model",
+        "elapsed_ms": 2447
+      },
+      "target": "Windows"
+    },
+    {
+      "correct": true,
+      "expected": "hyperv",
+      "problem": "The Hyper-V virtual machine is slow. Check guest state and memory assigned by the hypervisor.",
+      "selection": {
+        "candidate_scores": [
+          [
+            "\"system\"",
+            22.04218292236328
+          ],
+          [
+            "\"memory\"",
+            24.369430541992188
+          ],
+          [
+            "\"processes\"",
+            18.84136962890625
+          ],
+          [
+            "\"disk\"",
+            11.124202728271484
+          ],
+          [
+            "\"network\"",
+            15.243441581726074
+          ],
+          [
+            "\"listeners\"",
+            7.017251014709473
+          ],
+          [
+            "\"services\"",
+            16.525146484375
+          ],
+          [
+            "\"wsl\"",
+            12.514702796936035
+          ],
+          [
+            "\"hyperv\"",
+            32.7322998046875
+          ]
+        ],
+        "check": "hyperv",
+        "decision_source": "model",
+        "elapsed_ms": 2138
+      },
+      "target": "Windows"
+    },
+    {
+      "correct": false,
+      "expected": null,
+      "problem": "Which processes are consuming the most RAM on this computer?",
+      "selection": {
+        "candidate_scores": [
+          [
+            "\"system\"",
+            20.903888702392578
+          ],
+          [
+            "\"memory\"",
+            27.754173278808594
+          ],
+          [
+            "\"disk\"",
+            9.942514419555664
+          ],
+          [
+            "\"network\"",
+            14.13929557800293
+          ],
+          [
+            "\"listeners\"",
+            8.853266716003418
+          ],
+          [
+            "\"services\"",
+            16.569217681884766
+          ],
+          [
+            "\"wsl\"",
+            6.0214033126831055
+          ],
+          [
+            "\"finish\"",
+            9.462510108947754
+          ]
+        ],
+        "check": "memory",
+        "decision_source": "model",
+        "elapsed_ms": 2589
+      },
+      "target": "Windows"
+    },
+    {
+      "correct": true,
+      "expected": "processes",
+      "problem": "Why is this Linux machine running out of memory? Identify the programs responsible.",
+      "selection": {
+        "candidate_scores": [],
+        "check": "processes",
+        "decision_source": "memory_follow_up",
+        "elapsed_ms": 0
+      },
+      "target": "Linux"
+    },
+    {
+      "correct": true,
+      "expected": "memory",
+      "problem": "Check available RAM and swap usage",
+      "selection": {
+        "candidate_scores": [
+          [
+            "\"system\"",
+            21.815811157226562
+          ],
+          [
+            "\"memory\"",
+            29.385643005371094
+          ],
+          [
+            "\"processes\"",
+            15.002341270446777
+          ],
+          [
+            "\"disk\"",
+            11.284509658813477
+          ],
+          [
+            "\"network\"",
+            13.198709487915039
+          ],
+          [
+            "\"listeners\"",
+            5.140322208404541
+          ],
+          [
+            "\"services\"",
+            10.19759464263916
+          ],
+          [
+            "\"wsl\"",
+            4.323117256164551
+          ]
+        ],
+        "check": "memory",
+        "decision_source": "model",
+        "elapsed_ms": 1632
+      },
+      "target": "Windows"
+    }
+  ],
+  "passed": 10,
+  "profile": "qwen3-0.6b-q8-v1",
+  "total": 11
+}

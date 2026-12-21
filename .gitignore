@@ -1,0 +1,10 @@
+/target/
+/.tools/
+/dist/
+/models/*
+!/models/manifest.json
+*.report.json
+.env
+.env.*
+*.gguf
+*.zip

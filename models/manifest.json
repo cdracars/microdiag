@@ -1,0 +1,17 @@
+{
+  "profile": "qwen3-0.6b-q8-v1",
+  "model": "Qwen/Qwen3-0.6B-GGUF",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "name": "Qwen3-0.6B-Q8_0.gguf",
+      "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+      "url": "https://modelscope.cn/models/Qwen/Qwen3-0.6B-GGUF/resolve/master/Qwen3-0.6B-Q8_0.gguf"
+    },
+    {
+      "name": "tokenizer.json",
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "url": "https://modelscope.cn/models/Qwen/Qwen3-0.6B/resolve/master/tokenizer.json"
+    }
+  ]
+}
