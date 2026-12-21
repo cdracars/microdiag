@@ -26,8 +26,14 @@ try {
     foreach ($name in @('Qwen3-0.6B-Q8_0.gguf', 'tokenizer.json', 'LICENSE-QWEN.txt', 'manifest.json')) {
         Copy-Item -LiteralPath (Join-Path $root "models/$name") -Destination (Join-Path $out "models/$name") -Force
     }
-    foreach ($name in @('README.md', 'LICENSE', 'THIRD_PARTY.md')) {
+    foreach ($name in @('README.md', 'LICENSE', 'THIRD_PARTY.md', 'VALIDATION.md')) {
         Copy-Item -LiteralPath (Join-Path $root $name) -Destination (Join-Path $out $name) -Force
+    }
+    Copy-Item -LiteralPath (Join-Path $root "eval/result-$Platform.json") -Destination (Join-Path $out 'evaluation.json') -Force
+    $noticeDir = Join-Path $out 'notices'
+    New-Item -ItemType Directory -Force -Path $noticeDir | Out-Null
+    foreach ($file in Get-ChildItem -LiteralPath (Join-Path $root 'notices') -File) {
+        Copy-Item -LiteralPath $file.FullName -Destination $noticeDir -Force
     }
     Write-Host "Portable package: $out"
 } finally { Pop-Location }

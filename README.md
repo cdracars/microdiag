@@ -2,7 +2,9 @@
 
 microdiag is a Rust CLI that uses a bundled Qwen3-0.6B model to select diagnostic commands for Windows, WSL, and Linux. It runs on CPU. Inference runs inside the executable through Candle. The portable folder includes the model and tokenizer, so the destination machine needs no model installation, server, Python, API key, or network connection for inference.
 
-microdiag is a prototype. This repository contains the Rust source and [build scripts](#build). The scripts download and verify the model when you build a portable package. The [validation notes](VALIDATION.md) cover memory use, test results, and known limitations.
+Download the portable x64 package for [Windows and WSL](https://github.com/cdracars/microdiag/releases/download/v0.1.0/microdiag-windows-x64.zip) or [Linux](https://github.com/cdracars/microdiag/releases/download/v0.1.0/microdiag-linux-x64.zip). Each ZIP is about 658 MB and includes the model. Extract the whole folder before running the CLI. [SHA-256 checksums](https://github.com/cdracars/microdiag/releases/download/v0.1.0/SHA256SUMS.txt) are available for both downloads.
+
+This is a prototype. The [validation notes](VALIDATION.md) cover memory use, test results, and known limitations. See the [third-party notices](THIRD_PARTY.md) for the model and runtime licenses.
 
 To try the command runner without downloading the model, run this from the project directory with Rust and a working linker installed.
 
